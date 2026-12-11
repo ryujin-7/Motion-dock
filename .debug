@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionList>
+    <Extension Id="com.motiondock.extension.dev">
+        <HostList>
+            <Host Name="AEFT" Port="9245"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension">
+        <HostList>
+            <Host Name="AEFT" Port="9247"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.settings.dev">
+        <HostList>
+            <Host Name="AEFT" Port="9249"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.settings">
+        <HostList>
+            <Host Name="AEFT" Port="9251"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.editor.dev">
+        <HostList>
+            <Host Name="AEFT" Port="9253"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.editor">
+        <HostList>
+            <Host Name="AEFT" Port="9255"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.panel2.dev">
+        <HostList>
+            <Host Name="AEFT" Port="9257"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.panel2">
+        <HostList>
+            <Host Name="AEFT" Port="9259"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.panel3.dev">
+        <HostList>
+            <Host Name="AEFT" Port="9261"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.panel3">
+        <HostList>
+            <Host Name="AEFT" Port="9263"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.panel4.dev">
+        <HostList>
+            <Host Name="AEFT" Port="9265"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.panel4">
+        <HostList>
+            <Host Name="AEFT" Port="9267"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.panel5.dev">
+        <HostList>
+            <Host Name="AEFT" Port="9269"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.panel5">
+        <HostList>
+            <Host Name="AEFT" Port="9271"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.notice.dev">
+        <HostList>
+            <Host Name="AEFT" Port="9273"/>
+        </HostList>
+    </Extension>
+    <Extension Id="com.motiondock.extension.notice">
+        <HostList>
+            <Host Name="AEFT" Port="9275"/>
+        </HostList>
+    </Extension>
+</ExtensionList>
